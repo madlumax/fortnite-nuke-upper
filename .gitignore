@@ -1,0 +1,25 @@
+# === Unreal Engine / UEFN ===
+# Build-Artefakte und Editor-Müll (nicht versionieren)
+Saved/
+Intermediate/
+DerivedDataCache/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.opendb
+*.db
+ipch/
+Bundle/
+Build/
+# UEFN-spezifisch: temporäre Dateien
+*.tmp
+*.bak
+~$*
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Hinweis: In UEFN sollten Projektdatei (.utopia), Level (.usmap) und Content/
+# committet werden – nur die Blöcke oben ignorieren wir.
